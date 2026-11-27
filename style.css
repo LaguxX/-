@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f7f1e8; color: #382c25; margin: 0; }
+main { max-width: 1040px; margin: 32px auto; padding: 0 20px 28px; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); gap: 20px; align-items: start; }
+header { grid-column: 1 / -1; background: #704234; color: #fff; padding: 25px 28px; border-radius: 10px; }
+header .eyebrow { font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #f4d7ad; margin: 0 0 10px; }
+h1 { font-size: 30px; margin: 0 0 9px; }
+header p { margin: 0; line-height: 1.5; color: #f8e9dd; }
+h2 { font-size: 21px; margin: 0 0 16px; color: #704234; }
+.block { background: #fffdf9; border: 1px solid #e1d2be; border-radius: 10px; padding: 22px; min-width: 0; }
+.bookings-block { grid-column: 1 / -1; }
+label { display: block; margin: 14px 0 6px; font-size: 14px; font-weight: bold; }
+input, select, button { width: 100%; min-width: 0; padding: 11px; font: inherit; border: 1px solid #cdbba8; border-radius: 5px; background: white; color: #382c25; }
+input:focus, select:focus { outline: 2px solid #a26a44; outline-offset: 1px; }
+button { background: #8c5034; color: white; border-color: #8c5034; margin-top: 19px; cursor: pointer; font-weight: bold; }
+button:hover { background: #6f3c25; }
+button:focus-visible { outline: 2px solid #704234; outline-offset: 3px; }
+.message { border: 1px solid #d1b286; background: #f9ecd4; color: #694326; border-radius: 5px; padding: 12px; margin-bottom: 0; line-height: 1.45; }
+.message:empty { display: none; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { border-bottom: 1px solid #e3d7c8; padding: 12px 9px; text-align: left; }
+th { background: #eee2d1; color: #704234; font-weight: bold; }
+.status { display: inline-block; padding: 5px 8px; border-radius: 4px; font-size: 13px; font-weight: bold; }
+.free { color: #285a3c; background: #e3efdf; }
+.busy { color: #8b3833; background: #f7e2dc; }
+.note { font-size: 13px; color: #746558; line-height: 1.5; margin-top: -4px; }
+.booking { border: 1px solid #e3d7c8; background: #faf3e8; border-radius: 6px; padding: 14px; margin-top: 10px; overflow-wrap: anywhere; }
+.booking p { margin: 6px 0; }
+button.cancel { width: auto; padding: 8px 13px; margin-top: 5px; background: #fffdf9; color: #8b3833; border-color: #cfa69c; font-weight: normal; }
+button.cancel:hover { background: #f7e2dc; }
+@media (max-width: 760px) { main { grid-template-columns: minmax(0,1fr); margin: 16px auto; padding: 0 12px 16px; gap: 14px; } header { padding: 20px 16px; } h1 { font-size: 25px; } .block { padding: 16px; } th, td { padding: 9px 6px; } }
